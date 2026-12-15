@@ -7,15 +7,6 @@ authors:
     given-names: Yuki
     orcid: "https://orcid.org/0000-0001-5028-5129"
     affiliation: "Osaka Institute of Public Health, Division of Hygienic Chemistry"
-  - family-names: Tanaka
-    given-names: Misa
-    affiliation: "Osaka Institute of Public Health, Division of Hygienic Chemistry"
-  - family-names: Asada
-    given-names: Akiko
-    affiliation: "Osaka Institute of Public Health, Division of Hygienic Chemistry"
-  - family-names: Doi
-    given-names: Takahiro
-    affiliation: "Osaka Institute of Public Health, Division of Hygienic Chemistry"
 license: MIT
 repository-code: "https://github.com/yuhkiazuma/202612_lsd-analogs-in-vitro-kinetics"
 keywords:
