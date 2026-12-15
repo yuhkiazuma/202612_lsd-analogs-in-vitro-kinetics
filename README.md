@@ -64,7 +64,7 @@ The half-lives and clearances are also printed to the console.
 **Figures**
 
 - `results/figures_fit/<compound>_all_1.tiff` (Step 2): time course of one compound on a logarithmic peak-area axis. Filled markers are the mean ± SD of the replicates; open markers are the replicates removed as outliers; dashed lines are the fitted parent decay and metabolite curves. Colors indicate the pathway.
-- `results/Fig.2.tiff` (Step 1): one panel per target m/z (parent first), showing the mean peak area ± SD versus incubation time for every peak detected at that m/z.
+- `results/Fig.2.tiff` (Step 1): one panel per target m/z (parent first), showing the mean peak area ± SD versus incubation time for every peak detected at that m/z. The detected non-parent peaks are numbered in ascending order of m/z and then retention time: `NSBxx` for metabolites without the acyl group (these take the first numbers) and `SBxx` for metabolites that retain it (`xx` is a serial number). The label pool is defined by `remaining_names` in the script; adjust it to the number of peaks detected in your study.
 - `results/Fig4.tiff` (Step 3): panels (a)–(e) compare the compounds by structure (alkyl or aromatic acyl group) and TMS substitution (absent or present): (a) elimination rate of the parent, (b)–(e) apparent formation rate of each pathway (summed over isomers, except for monohydroxylation, where each isomer is plotted). Values below `KF_CUTOFF` are drawn faintly.
 - `results/Fig5.tiff` (Step 3): each metabolite is plotted by `kf` (x axis, log scale) versus `ke/kp` (y axis, log scale). The dashed line marks `ke = kp`. Marker shape indicates the compound; color and hatching indicate the pathway. Metabolites with `kf` below `KF_CUTOFF` are drawn faintly and without error bars.
 
