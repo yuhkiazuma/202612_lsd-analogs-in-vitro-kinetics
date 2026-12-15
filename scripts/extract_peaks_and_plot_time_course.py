@@ -63,6 +63,12 @@ RT_THRESHOLDS_BY_MZ = {
 }
 
 # Label filtering and renumbering configuration for Fig. 2
+# Metabolite numbering used in Fig. 2 (assigned automatically in Section 1):
+#   SBxx  = metabolites that retain the acyl group
+#   NSBxx = metabolites without the acyl group (e.g., LSD itself)
+#   xx    = two-digit serial number
+# Numbers are given in ascending order of m/z and then retention time, NSBxx first, then SBxx.
+# CUSTOM_LABELS and EXCLUDE_CONFIG below refer to these numbered labels.
 EXCLUDE_CONFIG = {
     "SB06": True,# Exclude targets not to be analyzed, such as isotopes
 }
@@ -240,11 +246,15 @@ mz_labels_df.loc[is_parent_meta, "label"] = "Parent"
 is_parent_plot = (df_plot["mz"] == PARENT_MZ) & (df_plot["RT"] == PARENT_RT)
 df_plot.loc[is_parent_plot, "label"] = "Parent"
 
+# Label pool for non-parent features: NSB01-NSB03 (no acyl group), then SB01-SB18 (acyl group retained).
+# Features are named in the order of ascending m/z, then retention time.
+# Edit the ranges below to match the number of features detected in your study.
+# remaining_names = [f"M{i:02d}" for i in range(1, 10)]
 grouped_mz_labels = mz_labels_df.sort_values(by=["mz", "RT"]).reset_index(drop=True)
 remaining_names = [f"NSB{i:02d}" for i in range(1, 4)] + [
     f"SB{i:02d}" for i in range(1, 19)
 ]
-# remaining_names = [f"M{i:02d}" for i in range(1, 10)]
+
 
 non_parent_labels = grouped_mz_labels.loc[
     grouped_mz_labels["label"] != "Parent", "label"
