@@ -12,6 +12,7 @@ Each release (tag) of this repository pins the code of this study. The version D
 | Release | Study | DOI |
 |---|---|---|
 | v1.0.0 | Four N-1-acylated LSD analogs (human liver microsomes) | [10.5281/zenodo.25218847](https://doi.org/10.5281/zenodo.25218847) |
+| v1.0.1 | Same code as v1.0.0; citation metadata (author) corrected | <!-- add Zenodo version DOI --> |
 
 ## Workflow
 
